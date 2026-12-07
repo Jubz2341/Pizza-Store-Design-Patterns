@@ -1,0 +1,26 @@
+Files in the folder includes:
+- Pizza.java
+- ThinCrustPizza.java
+- ThickCrustPizza.java
+- ToppingDecorator.java
+- Mushroom.java
+- Olive.java
+- Barbeque.java
+- Jalapeno.java
+- Cheese.java
+- PizzaStore.java 
+- PizzaOrder.java (Template Main)
+- ThickMushroomPizzaOrder.java
+- ThinMushroomOlivePizzaOrder.java
+- ThinMushroomBarbequeJalapenoPizzaOrder.java
+- Thickwith5ToppingPizzaOrder.java
+
+
+PizzaStore.java would print out the description and cost for: 
+- Thick crust pizza with mushroom
+- Thin crust pizza with mushroom and olive
+- Thin crust pizza with mushroom, barbeque and jalapeno
+- Thick crust pizza with all five toppings
+
+PizzaOrder.java uses the template design pattern and hook incase the customer wants it to be delivered. 
+
