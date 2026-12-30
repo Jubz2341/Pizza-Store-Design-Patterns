@@ -37,3 +37,10 @@ The program prints four pizza descriptions and costs, then demonstrates preparat
 ## Why this design matters
 
 Adding a topping does not require defining a separate pizza class for every possible combination. This is a practical example of composition, extensibility and separation of responsibilities.
+
+
+## Demo screenshot
+
+Example pizza orders, topping combinations, prices and preparation workflow.
+
+![Pizza Store execution output](09-Pizza-Store-Design-Patterns.webp)
