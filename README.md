@@ -1,13 +1,39 @@
-# Pizza Store – Design Patterns
-# This Project demonstrates the application of the Decorator Design Pattern and Template Method Design Pattern to develop a customizable pizza ordering system.
-Features
-- Supports thick-crust and thin-crust pizzas.
-- Provides five customizable toppings: mushroom, olive, cheese, jalapeño, and barbeque.
-- Dynamically calculates the total cost of each pizza.
-- Generates descriptions based on selected crusts and toppings.
-- Demonstrates multiple design patterns within the same problem domain.
-Design Patterns
-Decorator Pattern
-Allows toppings to be dynamically added to pizzas without modifying the original pizza classes, promoting flexibility, extensibility, and code reusability.
-Template Method Pattern
-Defines a structured approach to creating different types of pizzas while allowing individual steps to be customized.
+# Pizza Ordering System
+
+A Java application demonstrating how reusable software design patterns can support customizable pizza orders, flexible toppings and automatic price calculation.
+
+## Features
+
+- Thick- and thin-crust pizza bases.
+- Five toppings: mushroom, olive, cheese, jalapeño and barbeque.
+- Dynamic total cost and description for each combination.
+- Structured pizza preparation for predefined order configurations.
+
+## Design patterns
+
+| Pattern | Purpose |
+| --- | --- |
+| Decorator | Adds toppings to a pizza without changing the original crust class. |
+| Template Method | Defines a shared preparation workflow while allowing steps to vary by order type. |
+
+## Key classes
+
+- [Pizza](Pizza.java), [ThickCrustPizza](ThickCrustPizza.java), [ThinCrustPizza](ThinCrustPizza.java): base pizza model.
+- [ToppingDecorator](ToppingDecorator.java) and topping classes: reusable customization.
+- [PizzaOrder](PizzaOrder.java) and order subclasses: pizza preparation workflow.
+- [PizzaStore](PizzaStore.java): runnable demonstration.
+
+## Build and run
+
+Requires a Java Development Kit (JDK).
+
+```bash
+javac *.java
+java PizzaStore
+```
+
+The program prints four pizza descriptions and costs, then demonstrates preparation for the corresponding order types.
+
+## Why this design matters
+
+Adding a topping does not require defining a separate pizza class for every possible combination. This is a practical example of composition, extensibility and separation of responsibilities.
